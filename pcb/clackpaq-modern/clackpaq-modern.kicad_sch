@@ -7174,7 +7174,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown"
 			(at 75.565 36.83 0)
 			(effects
 				(font
@@ -7250,7 +7250,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 261.62 60.96 0)
 			(effects
 				(font
@@ -7320,7 +7320,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 271.78 54.61 90)
 			(effects
 				(font
@@ -7409,7 +7409,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 124.46 72.39 0)
 			(effects
 				(font
@@ -7479,7 +7479,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 203.2 54.61 90)
 			(effects
 				(font
@@ -7567,7 +7567,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 256.54 88.9 90)
 			(effects
 				(font
@@ -7656,7 +7656,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 170.18 38.1 0)
 			(effects
 				(font
@@ -7727,7 +7727,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 223.52 83.82 0)
 			(effects
 				(font
@@ -7797,7 +7797,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 241.3 54.61 90)
 			(effects
 				(font
@@ -7885,7 +7885,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 187.96 66.04 90)
 			(effects
 				(font
@@ -7973,7 +7973,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 127 43.18 90)
 			(effects
 				(font
@@ -8061,7 +8061,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 256.54 66.04 90)
 			(effects
 				(font
@@ -8150,7 +8150,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 132.08 83.82 0)
 			(effects
 				(font
@@ -8221,7 +8221,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 193.04 49.53 0)
 			(effects
 				(font
@@ -8291,7 +8291,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 142.24 43.18 90)
 			(effects
 				(font
@@ -8379,7 +8379,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 264.16 88.9 90)
 			(effects
 				(font
@@ -8533,7 +8533,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 154.94 49.53 0)
 			(effects
 				(font
@@ -8603,7 +8603,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 165.1 77.47 90)
 			(effects
 				(font
@@ -8692,7 +8692,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.25u"
 			(at 154.94 83.82 0)
 			(effects
 				(font
@@ -8762,7 +8762,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 142.24 66.04 90)
 			(effects
 				(font
@@ -8850,7 +8850,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 180.34 66.04 90)
 			(effects
 				(font
@@ -8937,7 +8937,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_Tantal_D4.5mm_P5.00mm"
 			(at 82.55 35.56 0)
 			(effects
 				(font
@@ -9007,7 +9007,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 233.68 43.18 90)
 			(effects
 				(font
@@ -9095,7 +9095,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 233.68 54.61 90)
 			(effects
 				(font
@@ -9183,7 +9183,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 218.44 88.9 90)
 			(effects
 				(font
@@ -9272,7 +9272,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 208.28 38.1 0)
 			(effects
 				(font
@@ -9407,7 +9407,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 264.16 77.47 90)
 			(effects
 				(font
@@ -9560,7 +9560,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 172.72 66.04 90)
 			(effects
 				(font
@@ -9649,7 +9649,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 200.66 38.1 0)
 			(effects
 				(font
@@ -9719,7 +9719,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 210.82 43.18 90)
 			(effects
 				(font
@@ -9808,7 +9808,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 132.08 72.39 0)
 			(effects
 				(font
@@ -9879,7 +9879,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 231.14 38.1 0)
 			(effects
 				(font
@@ -9949,7 +9949,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 203.2 66.04 90)
 			(effects
 				(font
@@ -10038,7 +10038,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_6.25u"
 			(at 177.8 83.82 0)
 			(effects
 				(font
@@ -10108,7 +10108,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 271.78 77.47 90)
 			(effects
 				(font
@@ -10197,7 +10197,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 147.32 38.1 0)
 			(effects
 				(font
@@ -10267,7 +10267,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 195.58 43.18 90)
 			(effects
 				(font
@@ -10356,7 +10356,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 124.46 49.53 0)
 			(effects
 				(font
@@ -10427,7 +10427,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 246.38 72.39 0)
 			(effects
 				(font
@@ -10498,7 +10498,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 139.7 38.1 0)
 			(effects
 				(font
@@ -10634,7 +10634,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 177.8 60.96 0)
 			(effects
 				(font
@@ -10705,7 +10705,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 185.42 72.39 0)
 			(effects
 				(font
@@ -10775,7 +10775,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 195.58 54.61 90)
 			(effects
 				(font
@@ -10863,7 +10863,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 127 66.04 90)
 			(effects
 				(font
@@ -10951,7 +10951,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 248.92 66.04 90)
 			(effects
 				(font
@@ -11040,7 +11040,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 254 38.1 0)
 			(effects
 				(font
@@ -11111,7 +11111,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 162.56 38.1 0)
 			(effects
 				(font
@@ -11181,7 +11181,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 233.68 66.04 90)
 			(effects
 				(font
@@ -11270,7 +11270,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 215.9 60.96 0)
 			(effects
 				(font
@@ -11341,7 +11341,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 254 83.82 0)
 			(effects
 				(font
@@ -11411,7 +11411,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 127 54.61 90)
 			(effects
 				(font
@@ -11499,7 +11499,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 180.34 43.18 90)
 			(effects
 				(font
@@ -11587,7 +11587,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 142.24 54.61 90)
 			(effects
 				(font
@@ -11675,7 +11675,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 248.92 88.9 90)
 			(effects
 				(font
@@ -11763,7 +11763,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 157.48 88.9 90)
 			(effects
 				(font
@@ -11851,7 +11851,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 149.86 43.18 90)
 			(effects
 				(font
@@ -11940,7 +11940,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_2.25u"
 			(at 231.14 60.96 0)
 			(effects
 				(font
@@ -12010,7 +12010,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 157.48 77.47 90)
 			(effects
 				(font
@@ -12098,7 +12098,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 264.16 54.61 90)
 			(effects
 				(font
@@ -12187,7 +12187,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 208.28 72.39 0)
 			(effects
 				(font
@@ -12258,7 +12258,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 124.46 38.1 0)
 			(effects
 				(font
@@ -12328,7 +12328,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 226.06 66.04 90)
 			(effects
 				(font
@@ -12416,7 +12416,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 226.06 88.9 90)
 			(effects
 				(font
@@ -12570,7 +12570,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 231.14 49.53 0)
 			(effects
 				(font
@@ -12641,7 +12641,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 147.32 60.96 0)
 			(effects
 				(font
@@ -12712,7 +12712,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 238.76 83.82 0)
 			(effects
 				(font
@@ -12782,7 +12782,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 180.34 77.47 90)
 			(effects
 				(font
@@ -12871,7 +12871,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 193.04 72.39 0)
 			(effects
 				(font
@@ -12942,7 +12942,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_2.00u_90deg"
 			(at 269.24 49.53 0)
 			(effects
 				(font
@@ -13013,7 +13013,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 261.62 83.82 0)
 			(effects
 				(font
@@ -13149,7 +13149,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 147.32 49.53 0)
 			(effects
 				(font
@@ -13216,7 +13216,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 116.84 115.57 0)
 			(effects
 				(font
@@ -13286,7 +13286,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 116.84 120.65 0)
 			(effects
 				(font
@@ -13357,7 +13357,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 269.24 38.1 0)
 			(effects
 				(font
@@ -13427,7 +13427,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 157.48 66.04 90)
 			(effects
 				(font
@@ -13516,7 +13516,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 215.9 38.1 0)
 			(effects
 				(font
@@ -13586,7 +13586,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 226.06 43.18 90)
 			(effects
 				(font
@@ -13675,7 +13675,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 215.9 83.82 0)
 			(effects
 				(font
@@ -13745,7 +13745,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 248.92 54.61 90)
 			(effects
 				(font
@@ -13833,7 +13833,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 127 88.9 90)
 			(effects
 				(font
@@ -13921,7 +13921,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 165.1 54.61 90)
 			(effects
 				(font
@@ -14010,7 +14010,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 170.18 49.53 0)
 			(effects
 				(font
@@ -14081,7 +14081,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 208.28 49.53 0)
 			(effects
 				(font
@@ -14152,7 +14152,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 170.18 60.96 0)
 			(effects
 				(font
@@ -14223,7 +14223,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.50u"
 			(at 139.7 49.53 0)
 			(effects
 				(font
@@ -14293,7 +14293,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 149.86 88.9 90)
 			(effects
 				(font
@@ -14381,7 +14381,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 203.2 77.47 90)
 			(effects
 				(font
@@ -14467,7 +14467,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Horizontal"
 			(at 64.77 78.74 0)
 			(effects
 				(font
@@ -14550,7 +14550,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 162.56 60.96 0)
 			(effects
 				(font
@@ -14620,7 +14620,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 187.96 54.61 90)
 			(effects
 				(font
@@ -14708,7 +14708,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 165.1 66.04 90)
 			(effects
 				(font
@@ -14796,7 +14796,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 165.1 43.18 90)
 			(effects
 				(font
@@ -14980,7 +14980,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 193.04 60.96 0)
 			(effects
 				(font
@@ -15051,7 +15051,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 177.8 72.39 0)
 			(effects
 				(font
@@ -15121,7 +15121,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 172.72 77.47 90)
 			(effects
 				(font
@@ -15209,7 +15209,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 241.3 77.47 90)
 			(effects
 				(font
@@ -15298,7 +15298,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 238.76 72.39 0)
 			(effects
 				(font
@@ -15369,7 +15369,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 200.66 72.39 0)
 			(effects
 				(font
@@ -15439,7 +15439,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 226.06 54.61 90)
 			(effects
 				(font
@@ -15527,7 +15527,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 248.92 77.47 90)
 			(effects
 				(font
@@ -15616,7 +15616,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 177.8 49.53 0)
 			(effects
 				(font
@@ -15686,7 +15686,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 195.58 66.04 90)
 			(effects
 				(font
@@ -15842,7 +15842,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 193.04 38.1 0)
 			(effects
 				(font
@@ -15912,7 +15912,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 210.82 77.47 90)
 			(effects
 				(font
@@ -16000,7 +16000,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 256.54 54.61 90)
 			(effects
 				(font
@@ -16089,7 +16089,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.25u"
 			(at 147.32 83.82 0)
 			(effects
 				(font
@@ -16160,7 +16160,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 223.52 49.53 0)
 			(effects
 				(font
@@ -16230,7 +16230,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 226.06 77.47 90)
 			(effects
 				(font
@@ -16319,7 +16319,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 170.18 72.39 0)
 			(effects
 				(font
@@ -16454,7 +16454,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 172.72 43.18 90)
 			(effects
 				(font
@@ -16542,7 +16542,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 187.96 43.18 90)
 			(effects
 				(font
@@ -16631,7 +16631,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 261.62 72.39 0)
 			(effects
 				(font
@@ -16701,7 +16701,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 149.86 54.61 90)
 			(effects
 				(font
@@ -16789,7 +16789,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 149.86 66.04 90)
 			(effects
 				(font
@@ -16877,7 +16877,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 157.48 43.18 90)
 			(effects
 				(font
@@ -17060,7 +17060,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 154.94 72.39 0)
 			(effects
 				(font
@@ -17127,7 +17127,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 127 153.67 0)
 			(effects
 				(font
@@ -17198,7 +17198,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 254 49.53 0)
 			(effects
 				(font
@@ -17269,7 +17269,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 162.56 49.53 0)
 			(effects
 				(font
@@ -17340,7 +17340,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 246.38 38.1 0)
 			(effects
 				(font
@@ -17410,7 +17410,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 256.54 77.47 90)
 			(effects
 				(font
@@ -17499,7 +17499,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_2.25u"
 			(at 139.7 72.39 0)
 			(effects
 				(font
@@ -17570,7 +17570,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 215.9 72.39 0)
 			(effects
 				(font
@@ -17637,7 +17637,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 43.18 36.83 0)
 			(effects
 				(font
@@ -17704,7 +17704,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 43.18 31.75 0)
 			(effects
 				(font
@@ -17774,7 +17774,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 134.62 43.18 90)
 			(effects
 				(font
@@ -17863,7 +17863,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.75u"
 			(at 223.52 72.39 0)
 			(effects
 				(font
@@ -17933,7 +17933,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 218.44 66.04 90)
 			(effects
 				(font
@@ -18021,7 +18021,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 172.72 54.61 90)
 			(effects
 				(font
@@ -18109,7 +18109,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 264.16 43.18 90)
 			(effects
 				(font
@@ -18197,7 +18197,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 203.2 43.18 90)
 			(effects
 				(font
@@ -18286,7 +18286,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 185.42 60.96 0)
 			(effects
 				(font
@@ -18421,7 +18421,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 218.44 54.61 90)
 			(effects
 				(font
@@ -18509,7 +18509,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 218.44 77.47 90)
 			(effects
 				(font
@@ -18598,7 +18598,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 246.38 49.53 0)
 			(effects
 				(font
@@ -18735,7 +18735,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 208.28 60.96 0)
 			(effects
 				(font
@@ -18806,7 +18806,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.50u"
 			(at 238.76 49.53 0)
 			(effects
 				(font
@@ -18876,7 +18876,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 248.92 43.18 90)
 			(effects
 				(font
@@ -18964,7 +18964,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 149.86 77.47 90)
 			(effects
 				(font
@@ -19053,7 +19053,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 132.08 49.53 0)
 			(effects
 				(font
@@ -19123,7 +19123,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 264.16 66.04 90)
 			(effects
 				(font
@@ -19211,7 +19211,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 210.82 66.04 90)
 			(effects
 				(font
@@ -19299,7 +19299,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 187.96 77.47 90)
 			(effects
 				(font
@@ -19384,7 +19384,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 43.18 34.29 0)
 			(effects
 				(font
@@ -19453,7 +19453,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
 			(at 72.39 110.49 90)
 			(effects
 				(font
@@ -19542,7 +19542,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 124.46 60.96 0)
 			(effects
 				(font
@@ -19612,7 +19612,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_Tantal_D4.5mm_P5.00mm"
 			(at 67.31 35.56 0)
 			(effects
 				(font
@@ -19683,7 +19683,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 124.46 83.82 0)
 			(effects
 				(font
@@ -19753,7 +19753,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 210.82 54.61 90)
 			(effects
 				(font
@@ -19842,7 +19842,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 147.32 72.39 0)
 			(effects
 				(font
@@ -19913,7 +19913,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 154.94 60.96 0)
 			(effects
 				(font
@@ -19984,7 +19984,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 162.56 72.39 0)
 			(effects
 				(font
@@ -20054,7 +20054,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 180.34 88.9 90)
 			(effects
 				(font
@@ -20142,7 +20142,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 134.62 77.47 90)
 			(effects
 				(font
@@ -20231,7 +20231,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.25u"
 			(at 139.7 83.82 0)
 			(effects
 				(font
@@ -20298,7 +20298,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 125.73 115.57 0)
 			(effects
 				(font
@@ -20369,7 +20369,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 154.94 38.1 0)
 			(effects
 				(font
@@ -20505,7 +20505,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 246.38 83.82 0)
 			(effects
 				(font
@@ -20641,7 +20641,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.75u"
 			(at 139.7 60.96 0)
 			(effects
 				(font
@@ -20711,7 +20711,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 142.24 77.47 90)
 			(effects
 				(font
@@ -20865,7 +20865,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 254 60.96 0)
 			(effects
 				(font
@@ -21118,7 +21118,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 134.62 88.9 90)
 			(effects
 				(font
@@ -21207,7 +21207,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 132.08 60.96 0)
 			(effects
 				(font
@@ -21276,7 +21276,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 134.62 120.65 0)
 			(effects
 				(font
@@ -21346,7 +21346,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 233.68 88.9 90)
 			(effects
 				(font
@@ -21434,7 +21434,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 195.58 77.47 90)
 			(effects
 				(font
@@ -21522,7 +21522,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 134.62 54.61 90)
 			(effects
 				(font
@@ -21611,7 +21611,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 223.52 60.96 0)
 			(effects
 				(font
@@ -21682,7 +21682,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_2.00u_90deg"
 			(at 269.24 72.39 0)
 			(effects
 				(font
@@ -21752,7 +21752,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 180.34 54.61 90)
 			(effects
 				(font
@@ -21837,7 +21837,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 127 175.26 0)
 			(effects
 				(font
@@ -21908,7 +21908,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 200.66 60.96 0)
 			(effects
 				(font
@@ -21978,7 +21978,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 241.3 43.18 90)
 			(effects
 				(font
@@ -22066,7 +22066,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 142.24 88.9 90)
 			(effects
 				(font
@@ -22151,7 +22151,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 134.62 115.57 0)
 			(effects
 				(font
@@ -22222,7 +22222,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 185.42 38.1 0)
 			(effects
 				(font
@@ -22293,7 +22293,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 231.14 83.82 0)
 			(effects
 				(font
@@ -22364,7 +22364,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 215.9 49.53 0)
 			(effects
 				(font
@@ -22434,7 +22434,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 134.62 66.04 90)
 			(effects
 				(font
@@ -22523,7 +22523,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 185.42 49.53 0)
 			(effects
 				(font
@@ -22592,7 +22592,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 125.73 120.65 0)
 			(effects
 				(font
@@ -22663,7 +22663,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 200.66 49.53 0)
 			(effects
 				(font
@@ -22734,7 +22734,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 132.08 38.1 0)
 			(effects
 				(font
@@ -22805,7 +22805,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_2.00u"
 			(at 238.76 38.1 0)
 			(effects
 				(font
@@ -22876,7 +22876,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 254 72.39 0)
 			(effects
 				(font
@@ -23011,7 +23011,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 157.48 54.61 90)
 			(effects
 				(font
@@ -23099,7 +23099,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 218.44 43.18 90)
 			(effects
 				(font
@@ -23188,7 +23188,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 261.62 38.1 0)
 			(effects
 				(font
@@ -23259,7 +23259,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 177.8 38.1 0)
 			(effects
 				(font
@@ -23397,7 +23397,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 208.28 83.82 0)
 			(effects
 				(font
@@ -23467,7 +23467,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 127 77.47 90)
 			(effects
 				(font
@@ -23556,7 +23556,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 246.38 60.96 0)
 			(effects
 				(font
@@ -23626,7 +23626,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 241.3 88.9 90)
 			(effects
 				(font
@@ -23714,7 +23714,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 256.54 43.18 90)
 			(effects
 				(font
@@ -23802,7 +23802,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Components:Diode_DO-35"
 			(at 271.78 43.18 90)
 			(effects
 				(font
@@ -23891,7 +23891,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 261.62 49.53 0)
 			(effects
 				(font
@@ -23962,7 +23962,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 			(at 223.52 38.1 0)
 			(effects
 				(font
