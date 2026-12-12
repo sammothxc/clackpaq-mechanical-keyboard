@@ -28,7 +28,9 @@ A drop-in replacement mechanical keyboard for the Compaq Portable I/Plus foam an
 
 ### Spacing Differences
 Original Keyboard Length: 18.75u / 357.18mm
+
 Modern/Compatible Keyboard Layout Lengths: 10u / 361.95mm
+
 Difference: 0.25u / 4.77mm
 
 Row Specific Key Spacings
