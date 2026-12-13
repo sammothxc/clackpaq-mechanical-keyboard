@@ -17523,6 +17523,50 @@
 		(layer "Edge.Cuts")
 		(uuid "fee24853-5407-490a-ad51-738c576bb36e")
 	)
+	(gr_text "Modern Plate Rev A, 12-13-2026"
+		(at 261.8627 265.225 0)
+		(layer "F.SilkS")
+		(uuid "0a4ce29e-adf0-433f-a369-219fa570571d")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.18)
+			)
+		)
+	)
+	(gr_text "github.com/sammothxc/"
+		(at 315.5353 263.024999 0)
+		(layer "F.SilkS")
+		(uuid "471eb92e-65f7-47bd-86b1-9265a088546b")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.18)
+			)
+		)
+	)
+	(gr_text "CLACKPAQ by sammothxc, 2025"
+		(at 261.8627 263.024999 0)
+		(layer "F.SilkS")
+		(uuid "611554d1-4540-4e97-abb1-33f94a455fb7")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.18)
+			)
+		)
+	)
+	(gr_text "clackpaq-mechanical-keyboard"
+		(at 315.5353 265.225 0)
+		(layer "F.SilkS")
+		(uuid "b348db20-be39-45e9-97e1-aaaa4fa15b07")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.18)
+			)
+		)
+	)
 	(gr_text "CLACKPAQ modern plate v2 - 17 x 4 in, FR4 1.6 mm, no copper; 10x M2 holes (2.2 mm) for 3 mm standoffs + 0.4 mm washers"
 		(at 313.79375 290.475 0)
 		(layer "Dwgs.User")
