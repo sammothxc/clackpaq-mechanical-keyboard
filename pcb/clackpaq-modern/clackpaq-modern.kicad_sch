@@ -6246,7 +6246,7 @@
 			)
 		)
 	)
-	(global_label "COL8"
+	(global_label "COL10"
 		(shape input)
 		(at 228.6 92.71 270)
 		(fields_autoplaced yes)

@@ -914,7 +914,7 @@
 	(footprint "ScottoKeebs_Components:Diode_DO-35"
 		(layer "F.Cu")
 		(uuid "00f5b4eb-b00c-4507-a66d-b9608bc3a9ee")
-		(at 167.878077 260.25)
+		(at 156.378077 260.25)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=4*2mm^2, , http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D81"
@@ -9509,7 +9509,7 @@
 	(footprint "Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown"
 		(layer "F.Cu")
 		(uuid "16d7ed7c-b6b4-4d25-b3d1-19e1e427c495")
-		(at 506.51625 174.23)
+		(at 508.01625 175.23)
 		(descr "TO-220-3, Horizontal, RM 2.54mm, see https://www.vishay.com/docs/66542/to-220-1.pdf, generated with kicad-footprint-generator TO_SOT_THT_generate.py")
 		(tags "TO-220-3 Horizontal RM 2.54mm")
 		(property "Reference" "U1"
@@ -10758,7 +10758,7 @@
 	(footprint "ScottoKeebs_Components:Diode_DO-35"
 		(layer "F.Cu")
 		(uuid "185a2bb4-24da-4064-902f-9b84001b7919")
-		(at 191.324231 260.25)
+		(at 196.824231 260.25)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=4*2mm^2, , http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D82"
@@ -13085,6 +13085,212 @@
 		)
 		(embedded_fonts no)
 		(model "${SCOTTOKEEBS_KICAD}/3dmodels/ScottoKeebs_Hotswap.3dshapes/Hotswap_MX.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Stabilizer_MX_2.00u"
+		(layer "F.Cu")
+		(uuid "1f3122d3-f7bb-4eb9-8a32-4425289d333f")
+		(at 506.858173 260.25 -90)
+		(descr "MX PCB Stabilizer 2.00u 2.25u 2.50u 2.75u")
+		(tags "MX Keyboard Stabilizer 2.00u 2.25u 2.50u 2.75u Cutout")
+		(property "Reference" "STAB5"
+			(at 0 -2 270)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e68fab2c-338b-441d-8edf-f3e6cd37c3c0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Stabilizer_MX_2.00u"
+			(at 0 2 270)
+			(layer "F.Fab")
+			(uuid "796895ba-2a8d-4bd5-99fc-0c88354f226c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2aabd8b0-c32d-41ca-bc52-29f0ab78324c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "03c46eec-6a35-4fcd-8aba-d9d9b29f5d84")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(fp_line
+			(start 0 2)
+			(end 0 -2)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "63b0152b-b835-4a6f-805c-864b9dd8e288")
+		)
+		(fp_line
+			(start -2 0)
+			(end 2 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "9117a54a-865a-4e67-9b8a-ab757006599d")
+		)
+		(fp_line
+			(start -15.313 6.77)
+			(end -8.563 6.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "7b06f15f-d272-4463-822d-386f297dd509")
+		)
+		(fp_line
+			(start -8.563 6.77)
+			(end -8.563 -5.53)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "8447a844-b9fa-4643-9a57-16662ff05185")
+		)
+		(fp_line
+			(start 8.563 6.77)
+			(end 15.313 6.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "336dcf5f-2c19-4e5c-91ca-222ebb1d7eb4")
+		)
+		(fp_line
+			(start 15.313 6.77)
+			(end 15.313 -5.53)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "6d1e370b-6e9a-4fab-9db5-eb2310982b7f")
+		)
+		(fp_line
+			(start -15.313 -5.53)
+			(end -15.313 6.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "285fa196-1885-41b9-b319-7848ec7bcd5c")
+		)
+		(fp_line
+			(start -8.563 -5.53)
+			(end -15.313 -5.53)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "085dc507-50b7-48c6-8d36-68c0c21884ae")
+		)
+		(fp_line
+			(start 8.563 -5.53)
+			(end 8.563 6.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "3e164431-1665-4dd0-8fd3-aa6b9401f942")
+		)
+		(fp_line
+			(start 15.313 -5.53)
+			(end 8.563 -5.53)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "b39d20ab-581d-41df-95c9-b886611336bf")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(uuid "53c5cf37-a941-4ccf-a5b1-d4a4c64aa119")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at -11.938 -6.985 270)
+			(size 3.048 3.048)
+			(drill 3.048)
+			(layers "*.Cu" "*.Mask")
+			(uuid "d61ff5b0-fcd4-4a8c-a8a8-3875fd6f62e1")
+		)
+		(pad "" np_thru_hole circle
+			(at -11.938 8.225 270)
+			(size 3.9878 3.9878)
+			(drill 3.9878)
+			(layers "*.Cu" "*.Mask")
+			(uuid "19f74872-6ed4-474a-9988-96bffc7b1974")
+		)
+		(pad "" np_thru_hole circle
+			(at 11.938 -6.985 270)
+			(size 3.048 3.048)
+			(drill 3.048)
+			(layers "*.Cu" "*.Mask")
+			(uuid "d963003e-82e3-4a8b-861e-6d3b33b15dda")
+		)
+		(pad "" np_thru_hole circle
+			(at 11.938 8.225 270)
+			(size 3.9878 3.9878)
+			(drill 3.9878)
+			(layers "*.Cu" "*.Mask")
+			(uuid "6d5349d5-065a-4a01-aacd-68001880491d")
+		)
+		(embedded_fonts no)
+		(model "${SCOTTOKEEBS_KICAD}/3dmodels/ScottoKeebs_Stabilizer.3dshapes/Stabilizer_MX_2.00u.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -19781,10 +19987,216 @@
 			)
 		)
 	)
+	(footprint "Stabilizer_MX_2.00u"
+		(layer "F.Cu")
+		(uuid "30bcece5-b000-465c-8b8e-a1b869aaf2d2")
+		(at 180.321634 250.725)
+		(descr "MX PCB Stabilizer 2.00u 2.25u 2.50u 2.75u")
+		(tags "MX Keyboard Stabilizer 2.00u 2.25u 2.50u 2.75u Cutout")
+		(property "Reference" "STAB3"
+			(at 0 -2 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d21d2569-784f-4563-90fa-0db8fa336218")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Stabilizer_MX_2.00u"
+			(at 0 2 0)
+			(layer "F.Fab")
+			(uuid "e32e9aa4-bd0c-4f3a-8e87-9fb63053390a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "af82bc5f-83b2-460c-976a-8006525024c2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7c4dcd53-8f88-4dce-bb51-26edcbf6ab59")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(fp_line
+			(start -2 0)
+			(end 2 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "382bba83-0873-44b5-aa69-b4dab0259df1")
+		)
+		(fp_line
+			(start 0 2)
+			(end 0 -2)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "c12ab040-94ac-464c-9741-e37fa421f8ce")
+		)
+		(fp_line
+			(start -15.313 -5.53)
+			(end -15.313 6.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "7a69b49d-1f02-481a-9539-5bf97f78d851")
+		)
+		(fp_line
+			(start -15.313 6.77)
+			(end -8.563 6.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "8815c780-03ab-48b4-a421-be4499e81aba")
+		)
+		(fp_line
+			(start -8.563 -5.53)
+			(end -15.313 -5.53)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "10b6cdff-e626-4a12-98b8-22c5c9d05389")
+		)
+		(fp_line
+			(start -8.563 6.77)
+			(end -8.563 -5.53)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "f31c5ac8-ba6d-4c4e-aefd-31ff2101dcf9")
+		)
+		(fp_line
+			(start 8.563 -5.53)
+			(end 8.563 6.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "dcc4c89d-bc1e-45e9-9bed-f889cbcf86ef")
+		)
+		(fp_line
+			(start 8.563 6.77)
+			(end 15.313 6.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "69c6b1de-af77-43d7-bc8b-9d1afa0a2bce")
+		)
+		(fp_line
+			(start 15.313 -5.53)
+			(end 8.563 -5.53)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "fd8cd02e-367d-4d09-bc61-6d6438aa0033")
+		)
+		(fp_line
+			(start 15.313 6.77)
+			(end 15.313 -5.53)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "51f2b704-52ca-4e2b-a6f5-8e3003a15549")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "726f751f-47a9-41e4-a814-adf8943c78a9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at -11.938 -6.985)
+			(size 3.048 3.048)
+			(drill 3.048)
+			(layers "*.Cu" "*.Mask")
+			(uuid "1207e370-a80d-4eb3-8a8e-655224710d75")
+		)
+		(pad "" np_thru_hole circle
+			(at -11.938 8.225)
+			(size 3.9878 3.9878)
+			(drill 3.9878)
+			(layers "*.Cu" "*.Mask")
+			(uuid "6ce73b1b-613e-47bb-b8b8-19f3440a513d")
+		)
+		(pad "" np_thru_hole circle
+			(at 11.938 -6.985)
+			(size 3.048 3.048)
+			(drill 3.048)
+			(layers "*.Cu" "*.Mask")
+			(uuid "8448b67d-f1cb-46a2-8163-8605a7bcb02f")
+		)
+		(pad "" np_thru_hole circle
+			(at 11.938 8.225)
+			(size 3.9878 3.9878)
+			(drill 3.9878)
+			(layers "*.Cu" "*.Mask")
+			(uuid "faf3c7f1-3e98-4770-aa5b-f0c2768cb745")
+		)
+		(embedded_fonts no)
+		(model "${SCOTTOKEEBS_KICAD}/3dmodels/ScottoKeebs_Stabilizer.3dshapes/Stabilizer_MX_2.00u.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "31905d43-b197-4fef-9adb-66b9a05aefd1")
-		(at 296.49 170.2375)
+		(at 381.45625 170.2375)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R10"
@@ -21841,7 +22253,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "3d52d11c-d3f7-49a6-94ff-0b21cc2070eb")
-		(at 313.15875 169.7625)
+		(at 398.125 169.7625)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R9"
@@ -23480,6 +23892,212 @@
 			)
 		)
 	)
+	(footprint "Stabilizer_MX_2.00u"
+		(layer "F.Cu")
+		(uuid "448d6a69-2500-495e-99c4-5cf60c21fb01")
+		(at 422.533138 193.575)
+		(descr "MX PCB Stabilizer 2.00u 2.25u 2.50u 2.75u")
+		(tags "MX Keyboard Stabilizer 2.00u 2.25u 2.50u 2.75u Cutout")
+		(property "Reference" "STAB1"
+			(at 0 -2 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "fe3b8515-8ef2-46b2-aa61-1e0963a56e5a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Stabilizer_MX_2.00u"
+			(at 0 2 0)
+			(layer "F.Fab")
+			(uuid "7d0c1c56-f870-493e-af7c-ed2223afa05b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ee8f8b58-ee1d-4815-ade7-ce84e2c16191")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cd37c94d-ee7b-4415-99a8-12c2225f01a1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(fp_line
+			(start -2 0)
+			(end 2 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "d50edb44-8f92-47e6-a382-15cc5fc3811b")
+		)
+		(fp_line
+			(start 0 2)
+			(end 0 -2)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "9dd692c0-3fa2-4379-899b-422ee3000355")
+		)
+		(fp_line
+			(start -15.313 -5.53)
+			(end -15.313 6.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "96b34abe-c5dd-422c-b9fe-4b01db35cceb")
+		)
+		(fp_line
+			(start -15.313 6.77)
+			(end -8.563 6.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "1d5c2f62-fce2-4688-b90d-faeeb014a606")
+		)
+		(fp_line
+			(start -8.563 -5.53)
+			(end -15.313 -5.53)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "69046f88-b585-4ecc-9ccc-936db79cf373")
+		)
+		(fp_line
+			(start -8.563 6.77)
+			(end -8.563 -5.53)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "a3da3a8d-7cac-42c1-b481-15c798e16a98")
+		)
+		(fp_line
+			(start 8.563 -5.53)
+			(end 8.563 6.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "84799211-fa11-4f7a-9d56-7e08bf1f5874")
+		)
+		(fp_line
+			(start 8.563 6.77)
+			(end 15.313 6.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "fbbd962f-fc72-48bf-92cd-8e427c524e8b")
+		)
+		(fp_line
+			(start 15.313 -5.53)
+			(end 8.563 -5.53)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "5b54cd3b-eee9-43d2-a377-1a31f2a85fa0")
+		)
+		(fp_line
+			(start 15.313 6.77)
+			(end 15.313 -5.53)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "4aa0b1dd-b1c5-4fca-a34e-036ab844ffa3")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "bc4d1b6c-ef21-41fa-b7c4-013651e24f5b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at -11.938 -6.985)
+			(size 3.048 3.048)
+			(drill 3.048)
+			(layers "*.Cu" "*.Mask")
+			(uuid "1273f9f0-f4d2-43bc-9fd9-ddb5f9a86eba")
+		)
+		(pad "" np_thru_hole circle
+			(at -11.938 8.225)
+			(size 3.9878 3.9878)
+			(drill 3.9878)
+			(layers "*.Cu" "*.Mask")
+			(uuid "738868ea-fc0b-4185-bbb6-7de10c801168")
+		)
+		(pad "" np_thru_hole circle
+			(at 11.938 -6.985)
+			(size 3.048 3.048)
+			(drill 3.048)
+			(layers "*.Cu" "*.Mask")
+			(uuid "752ce539-6e8d-4fa3-b474-99d8f0de351d")
+		)
+		(pad "" np_thru_hole circle
+			(at 11.938 8.225)
+			(size 3.9878 3.9878)
+			(drill 3.9878)
+			(layers "*.Cu" "*.Mask")
+			(uuid "b4212f75-a44c-4d5b-aa08-164a3513fb60")
+		)
+		(embedded_fonts no)
+		(model "${SCOTTOKEEBS_KICAD}/3dmodels/ScottoKeebs_Stabilizer.3dshapes/Stabilizer_MX_2.00u.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.00u"
 		(layer "F.Cu")
 		(uuid "45376de6-c21d-4f4e-918e-e7be4711c0f1")
@@ -24176,7 +24794,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "46b0c984-004c-499e-af7e-b4938bb72e7f")
-		(at 296.49 160.2375)
+		(at 381.45625 160.2375)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R1"
@@ -25125,7 +25743,7 @@
 	(footprint "ScottoKeebs_Components:Diode_DO-35"
 		(layer "F.Cu")
 		(uuid "4c15b512-b8d6-4769-81e5-1a150d061847")
-		(at 504.000674 250.725)
+		(at 504 241.2)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=4*2mm^2, , http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D80"
@@ -27914,7 +28532,7 @@
 	(footprint "ScottoKeebs_Components:Diode_DO-35"
 		(layer "F.Cu")
 		(uuid "568f80c7-e3d3-405e-862e-d0bb0abeffdc")
-		(at 403.377597 241.2)
+		(at 396.127597 241.2)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=4*2mm^2, , http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D75"
@@ -35030,7 +35648,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "62efe37c-07fd-4f2d-8722-be0cad67114d")
-		(at 291.26875 170.2375 180)
+		(at 376.235 170.2375 180)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R11"
@@ -36148,7 +36766,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "65e98a62-d3b4-49f5-928b-f7f2df4c0e94")
-		(at 281.10875 175.2375)
+		(at 366.075 175.2375)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R6"
@@ -44813,7 +45431,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "81a5da96-fbfb-4b06-85e0-1b5a16f8c902")
-		(at 296.49 175.2375)
+		(at 381.45625 175.2375)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R5"
@@ -44976,7 +45594,7 @@
 	(footprint "Capacitor_THT:CP_Radial_Tantal_D4.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "8242a3f0-236e-46cf-9623-bc0b04564386")
-		(at 503.05625 178)
+		(at 490.825001 176.900001)
 		(descr "CP, Radial_Tantal series, Radial, pin pitch=5.00mm, diameter=4.5mm, height=10mm, Tantal Electrolytic Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/TANTAL-TB-Serie%23.pdf")
 		(tags "CP Radial_Tantal series Radial pin pitch 5.00mm diameter 4.5mm height 10mm Tantal Electrolytic Capacitor")
 		(property "Reference" "C1"
@@ -45844,7 +46462,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "869ad67f-4754-4ec8-822a-3beef5050d08")
-		(at 291.26875 160.2375 180)
+		(at 376.235 160.2375 180)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R7"
@@ -47224,7 +47842,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "8d18a436-0e41-47b5-9995-7af128abf5b4")
-		(at 313.15875 164.2375)
+		(at 398.125 164.2375)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R4"
@@ -50159,7 +50777,7 @@
 	(footprint "ScottoKeebs_Components:Diode_DO-35"
 		(layer "F.Cu")
 		(uuid "94ee6400-6d18-4f9b-a11f-93573e77021b")
-		(at 424.438139 203.1)
+		(at 435.188139 221.35)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=4*2mm^2, , http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D42"
@@ -50683,7 +51301,7 @@
 	(footprint "ScottoKeebs_Components:Diode_DO-35"
 		(layer "F.Cu")
 		(uuid "961b902c-4f65-42e5-adab-63aa210e0ee1")
-		(at 400.861147 203.1)
+		(at 398.611147 203.1)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=4*2mm^2, , http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D41"
@@ -54593,6 +55211,212 @@
 			)
 		)
 	)
+	(footprint "Stabilizer_MX_2.00u"
+		(layer "F.Cu")
+		(uuid "9fe508a4-0180-46a0-951b-e16807f600c0")
+		(at 506.858173 222.15 -90)
+		(descr "MX PCB Stabilizer 2.00u 2.25u 2.50u 2.75u")
+		(tags "MX Keyboard Stabilizer 2.00u 2.25u 2.50u 2.75u Cutout")
+		(property "Reference" "STAB4"
+			(at 0 -2 270)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "fa480915-c610-4d3a-a4ff-dac3e8bba6de")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Stabilizer_MX_2.00u"
+			(at 0 2 270)
+			(layer "F.Fab")
+			(uuid "e583f329-c3a2-423c-b870-e6f1ade07b17")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8123057c-111c-4d9d-baad-c3e4d247e33e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "60876878-1166-4882-bf20-e4cf4e203314")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(fp_line
+			(start 0 2)
+			(end 0 -2)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "b5845e0e-04d9-4196-9cf5-75f211942a92")
+		)
+		(fp_line
+			(start -2 0)
+			(end 2 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "0a3a3199-31b5-47a6-8758-ea32a199c317")
+		)
+		(fp_line
+			(start -15.313 6.77)
+			(end -8.563 6.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "75cd62db-9121-4a91-a5cc-e55f57583f3f")
+		)
+		(fp_line
+			(start -8.563 6.77)
+			(end -8.563 -5.53)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "1297abc9-6f42-446e-92e0-97214b777f46")
+		)
+		(fp_line
+			(start 8.563 6.77)
+			(end 15.313 6.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "1c069a70-de2a-4a72-9ed5-664ab197982c")
+		)
+		(fp_line
+			(start 15.313 6.77)
+			(end 15.313 -5.53)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "12fb483b-1792-4fd1-ab2f-35f585cdf945")
+		)
+		(fp_line
+			(start -15.313 -5.53)
+			(end -15.313 6.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "e5c1df73-a7e4-4e13-aab6-46cc1a53cc59")
+		)
+		(fp_line
+			(start -8.563 -5.53)
+			(end -15.313 -5.53)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "fb0466d5-f5dc-4dbd-8355-ef8600cee993")
+		)
+		(fp_line
+			(start 8.563 -5.53)
+			(end 8.563 6.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "89eb8ca4-e211-49a0-9580-d515908e4d1d")
+		)
+		(fp_line
+			(start 15.313 -5.53)
+			(end 8.563 -5.53)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "9ebe3146-ee85-4a5c-9a62-f7363ed06050")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(uuid "b7c432de-63c1-491c-8428-327dfeb9f550")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at -11.938 -6.985 270)
+			(size 3.048 3.048)
+			(drill 3.048)
+			(layers "*.Cu" "*.Mask")
+			(uuid "43cd8095-fb10-4169-8d7f-f3dfd42af3e0")
+		)
+		(pad "" np_thru_hole circle
+			(at -11.938 8.225 270)
+			(size 3.9878 3.9878)
+			(drill 3.9878)
+			(layers "*.Cu" "*.Mask")
+			(uuid "9ad022d9-3190-48fd-a995-5fbb7b427181")
+		)
+		(pad "" np_thru_hole circle
+			(at 11.938 -6.985 270)
+			(size 3.048 3.048)
+			(drill 3.048)
+			(layers "*.Cu" "*.Mask")
+			(uuid "7b0698e7-050e-4878-9cca-2a79d8083119")
+		)
+		(pad "" np_thru_hole circle
+			(at 11.938 8.225 270)
+			(size 3.9878 3.9878)
+			(drill 3.9878)
+			(layers "*.Cu" "*.Mask")
+			(uuid "922c0e46-336a-41c0-8fb3-e78488d06308")
+		)
+		(embedded_fonts no)
+		(model "${SCOTTOKEEBS_KICAD}/3dmodels/ScottoKeebs_Stabilizer.3dshapes/Stabilizer_MX_2.00u.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "ScottoKeebs_Hotswap:Hotswap_MX_Plated_1.50u"
 		(layer "F.Cu")
 		(uuid "a086a487-11b0-4a24-9fcd-4df754458130")
@@ -55289,7 +56113,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "a12d36ba-0117-4db9-9a1b-cf41a7e82481")
-		(at 291.26875 165.2375 180)
+		(at 376.235 165.2375 180)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R8"
@@ -57624,7 +58448,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "a80c762f-b03d-48f4-ac90-ab526ecbea76")
-		(at 323.31875 160.2375 180)
+		(at 408.285 160.2375 180)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R3"
@@ -64365,6 +65189,212 @@
 		)
 		(embedded_fonts no)
 		(model "${SCOTTOKEEBS_KICAD}/3dmodels/ScottoKeebs_Components.3dshapes/Diode_DO-35.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Stabilizer_MX_6.25u"
+		(layer "F.Cu")
+		(uuid "b828134d-392f-4585-8576-0d76c0fd236f")
+		(at 288.699038 269.775 180)
+		(descr "MX PCB Stabilizer 6.25u")
+		(tags "MX Keyboard Stabilizer 6.25u Cutout")
+		(property "Reference" "STAB6"
+			(at 0 -2 180)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9dfa3bca-d62e-4765-ace0-b958ed8c4b43")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Stabilizer_MX_6.25u"
+			(at 0 2 180)
+			(layer "F.Fab")
+			(uuid "a5f2b932-694e-4e60-9813-9b1de0575c35")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "81472d99-e1ea-4c78-996c-69186475b1cc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3c11e2dc-d786-4c23-bfaa-04f31f4400c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(fp_line
+			(start 0 2)
+			(end 0 -2)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "5deddd72-fc11-439f-9f65-454439bbc3b6")
+		)
+		(fp_line
+			(start -2 0)
+			(end 2 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "86aa54ba-c8cf-4650-8403-864aea81f13b")
+		)
+		(fp_line
+			(start 53.375 6.77)
+			(end 53.375 -5.53)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "961df50d-ea62-4973-ab3c-326b7942a751")
+		)
+		(fp_line
+			(start 53.375 -5.53)
+			(end 46.625 -5.53)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "70c503fe-8312-4ad5-b162-a6dff9fb7647")
+		)
+		(fp_line
+			(start 46.625 6.77)
+			(end 53.375 6.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "d20c68be-6f7b-49ba-ba89-a5861000fe2f")
+		)
+		(fp_line
+			(start 46.625 -5.53)
+			(end 46.625 6.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "c9af05e4-1478-4da7-9d5f-ef54ba09d257")
+		)
+		(fp_line
+			(start -46.625 6.77)
+			(end -46.625 -5.53)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "271406fe-66c3-43b0-b475-c90c00588973")
+		)
+		(fp_line
+			(start -46.625 -5.53)
+			(end -53.375 -5.53)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "87c5c9bd-7be9-4f78-a145-55115839443b")
+		)
+		(fp_line
+			(start -53.375 6.77)
+			(end -46.625 6.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "6d4b69ee-27b4-40d7-b928-a653bff42dcb")
+		)
+		(fp_line
+			(start -53.375 -5.53)
+			(end -53.375 6.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "7e3b8c7f-43e5-476b-b8a8-0fc5905706cd")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(uuid "a4ff1b6b-26d3-40c7-8cbc-37ab66095c59")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at -50 -6.985 180)
+			(size 3.048 3.048)
+			(drill 3.048)
+			(layers "*.Cu" "*.Mask")
+			(uuid "adaaa297-31d6-438d-b47d-5c38c7f2a197")
+		)
+		(pad "" np_thru_hole circle
+			(at -50 8.225 180)
+			(size 3.9878 3.9878)
+			(drill 3.9878)
+			(layers "*.Cu" "*.Mask")
+			(uuid "0f057ba4-e69c-4507-9c32-fdd6ab43a9f9")
+		)
+		(pad "" np_thru_hole circle
+			(at 50 -6.985 180)
+			(size 3.048 3.048)
+			(drill 3.048)
+			(layers "*.Cu" "*.Mask")
+			(uuid "6b61a32d-623d-4989-880c-85563ee82d06")
+		)
+		(pad "" np_thru_hole circle
+			(at 50 8.225 180)
+			(size 3.9878 3.9878)
+			(drill 3.9878)
+			(layers "*.Cu" "*.Mask")
+			(uuid "f191e61e-48e7-4708-8bb8-bbdbd99bcd5a")
+		)
+		(embedded_fonts no)
+		(model "${SCOTTOKEEBS_KICAD}/3dmodels/ScottoKeebs_Stabilizer.3dshapes/Stabilizer_MX_6.25u.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -72620,7 +73650,7 @@
 	(footprint "ScottoKeebs_Components:Diode_DO-35"
 		(layer "F.Cu")
 		(uuid "d49cfe7e-c990-4be7-a15e-b6bb4b298767")
-		(at 429.266058 241.2)
+		(at 436.516058 241.2)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=4*2mm^2, , http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D76"
@@ -77657,7 +78687,7 @@
 	(footprint "Capacitor_THT:CP_Radial_Tantal_D4.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "e0d133f0-9f82-48fd-b086-1043e7cb6546")
-		(at 515.05625 178 180)
+		(at 503.425001 176.900001 180)
 		(descr "CP, Radial_Tantal series, Radial, pin pitch=5.00mm, diameter=4.5mm, height=10mm, Tantal Electrolytic Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/TANTAL-TB-Serie%23.pdf")
 		(tags "CP Radial_Tantal series Radial pin pitch 5.00mm diameter 4.5mm height 10mm Tantal Electrolytic Capacitor")
 		(property "Reference" "C2"
@@ -81990,7 +83020,7 @@
 	(footprint "ScottoKeebs_Components:Diode_DO-35"
 		(layer "F.Cu")
 		(uuid "e76c5f57-288f-4c58-aa60-60188b793c26")
-		(at 504.000674 212.625)
+		(at 504 203.1)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=4*2mm^2, , http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D46"
@@ -82945,7 +83975,7 @@
 	(footprint "ScottoKeebs_Components:Diode_DO-35"
 		(layer "F.Cu")
 		(uuid "e7d9751c-d779-4381-a31a-bc616a55322e")
-		(at 285.841539 260.25)
+		(at 297.34 269.775)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=4*2mm^2, , http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D84"
@@ -83731,7 +84761,7 @@
 	(footprint "Module:RaspberryPi_Pico_Common_Unspecified"
 		(layer "F.Cu")
 		(uuid "ebadad11-de65-454a-a516-aba8ee536d1f")
-		(at 226.16375 169.1275 90)
+		(at 324.331249 169.1275 90)
 		(descr "Raspberry Pi Pico versatile common (Pico & Pico W) footprint for surface-mount or through-hole hand soldering, supports Raspberry Pi Pico 2, default socketed model has height of 8.51mm, https://datasheets.raspberrypi.com/pico/pico-datasheet.pdf")
 		(tags "module usb pcb antenna")
 		(property "Reference" "A1"
@@ -86692,8 +87722,8 @@
 			)
 			(polygon
 				(pts
-					(xy 251.153645 171.5275) (xy 247.503645 176.2275) (xy 243.16375 176.2275) (xy 243.16375 162.0275)
-					(xy 247.503645 162.0275) (xy 251.153645 166.7275) (xy 252.16375 166.7275) (xy 252.16375 171.5275)
+					(xy 349.321144 171.5275) (xy 345.671144 176.2275) (xy 341.331249 176.2275) (xy 341.331249 162.0275)
+					(xy 345.671144 162.0275) (xy 349.321144 166.7275) (xy 350.331249 166.7275) (xy 350.331249 171.5275)
 				)
 			)
 		)
@@ -86726,10 +87756,10 @@
 			)
 			(polygon
 				(pts
-					(xy 230.964148 169.498722) (xy 230.908428 169.443002) (xy 230.878272 169.3702) (xy 230.87635 169.3308)
-					(xy 230.87635 168.5434) (xy 232.85115 168.5434) (xy 232.85115 169.3308) (xy 232.849228 169.3702)
-					(xy 232.819072 169.443002) (xy 232.763352 169.498722) (xy 232.69055 169.528878) (xy 232.65115 169.5308)
-					(xy 231.07635 169.5308) (xy 231.03695 169.528878)
+					(xy 329.131647 169.498722) (xy 329.075927 169.443002) (xy 329.045771 169.3702) (xy 329.043849 169.3308)
+					(xy 329.043849 168.5434) (xy 331.018649 168.5434) (xy 331.018649 169.3308) (xy 331.016727 169.3702)
+					(xy 330.986571 169.443002) (xy 330.930851 169.498722) (xy 330.858049 169.528878) (xy 330.818649 169.5308)
+					(xy 329.243849 169.5308) (xy 329.204449 169.528878)
 				)
 			)
 		)
@@ -86762,10 +87792,10 @@
 			)
 			(polygon
 				(pts
-					(xy 232.85115 167.756) (xy 232.85115 168.5434) (xy 230.87635 168.5434) (xy 230.87635 167.756) (xy 230.878272 167.7166)
-					(xy 230.908427 167.643798) (xy 230.964148 167.588077) (xy 231.03695 167.557922) (xy 231.07635 167.556)
-					(xy 232.65115 167.556) (xy 232.69055 167.557922) (xy 232.763352 167.588077) (xy 232.819073 167.643798)
-					(xy 232.849228 167.7166)
+					(xy 331.018649 167.756) (xy 331.018649 168.5434) (xy 329.043849 168.5434) (xy 329.043849 167.756)
+					(xy 329.045771 167.7166) (xy 329.075926 167.643798) (xy 329.131647 167.588077) (xy 329.204449 167.557922)
+					(xy 329.243849 167.556) (xy 330.818649 167.556) (xy 330.858049 167.557922) (xy 330.930851 167.588077)
+					(xy 330.986572 167.643798) (xy 331.016727 167.7166)
 				)
 			)
 		)
@@ -86798,11 +87828,11 @@
 			)
 			(polygon
 				(pts
-					(xy 201.348205 171.075361) (xy 201.221583 171.041432) (xy 201.108056 170.975888) (xy 201.015362 170.883194)
-					(xy 200.949818 170.769667) (xy 200.915889 170.643045) (xy 200.91375 170.5775) (xy 200.91375 170.1275)
-					(xy 202.81375 170.1275) (xy 202.81375 170.5775) (xy 202.811611 170.643045) (xy 202.777682 170.769667)
-					(xy 202.712138 170.883194) (xy 202.619444 170.975888) (xy 202.505917 171.041432) (xy 202.379295 171.075361)
-					(xy 202.31375 171.0775) (xy 201.41375 171.0775)
+					(xy 299.515704 171.075361) (xy 299.389082 171.041432) (xy 299.275555 170.975888) (xy 299.182861 170.883194)
+					(xy 299.117317 170.769667) (xy 299.083388 170.643045) (xy 299.081249 170.5775) (xy 299.081249 170.1275)
+					(xy 300.981249 170.1275) (xy 300.981249 170.5775) (xy 300.97911 170.643045) (xy 300.945181 170.769667)
+					(xy 300.879637 170.883194) (xy 300.786943 170.975888) (xy 300.673416 171.041432) (xy 300.546794 171.075361)
+					(xy 300.481249 171.0775) (xy 299.581249 171.0775)
 				)
 			)
 		)
@@ -86835,11 +87865,11 @@
 			)
 			(polygon
 				(pts
-					(xy 201.363205 169.075361) (xy 201.236583 169.041432) (xy 201.123056 168.975888) (xy 201.030362 168.883194)
-					(xy 200.964818 168.769667) (xy 200.930889 168.643045) (xy 200.92875 168.5775) (xy 200.92875 168.1275)
-					(xy 202.82875 168.1275) (xy 202.82875 168.5775) (xy 202.826611 168.643045) (xy 202.792682 168.769667)
-					(xy 202.727138 168.883194) (xy 202.634444 168.975888) (xy 202.520917 169.041432) (xy 202.394295 169.075361)
-					(xy 202.32875 169.0775) (xy 201.42875 169.0775)
+					(xy 299.530704 169.075361) (xy 299.404082 169.041432) (xy 299.290555 168.975888) (xy 299.197861 168.883194)
+					(xy 299.132317 168.769667) (xy 299.098388 168.643045) (xy 299.096249 168.5775) (xy 299.096249 168.1275)
+					(xy 300.996249 168.1275) (xy 300.996249 168.5775) (xy 300.99411 168.643045) (xy 300.960181 168.769667)
+					(xy 300.894637 168.883194) (xy 300.801943 168.975888) (xy 300.688416 169.041432) (xy 300.561794 169.075361)
+					(xy 300.496249 169.0775) (xy 299.596249 169.0775)
 				)
 			)
 		)
@@ -86872,11 +87902,11 @@
 			)
 			(polygon
 				(pts
-					(xy 202.81375 170.1275) (xy 202.81375 169.6775) (xy 202.811611 169.611955) (xy 202.777683 169.485333)
-					(xy 202.712138 169.371806) (xy 202.619444 169.279112) (xy 202.505917 169.213567) (xy 202.379295 169.179639)
-					(xy 202.31375 169.1775) (xy 201.41375 169.1775) (xy 201.348205 169.179639) (xy 201.221583 169.213567)
-					(xy 201.108056 169.279112) (xy 201.015362 169.371806) (xy 200.949817 169.485333) (xy 200.915889 169.611955)
-					(xy 200.91375 169.6775) (xy 200.91375 170.1275)
+					(xy 300.981249 170.1275) (xy 300.981249 169.6775) (xy 300.97911 169.611955) (xy 300.945182 169.485333)
+					(xy 300.879637 169.371806) (xy 300.786943 169.279112) (xy 300.673416 169.213567) (xy 300.546794 169.179639)
+					(xy 300.481249 169.1775) (xy 299.581249 169.1775) (xy 299.515704 169.179639) (xy 299.389082 169.213567)
+					(xy 299.275555 169.279112) (xy 299.182861 169.371806) (xy 299.117316 169.485333) (xy 299.083388 169.611955)
+					(xy 299.081249 169.6775) (xy 299.081249 170.1275)
 				)
 			)
 		)
@@ -86909,11 +87939,11 @@
 			)
 			(polygon
 				(pts
-					(xy 202.82875 168.1275) (xy 202.82875 167.6775) (xy 202.826611 167.611955) (xy 202.792683 167.485333)
-					(xy 202.727138 167.371806) (xy 202.634444 167.279112) (xy 202.520917 167.213567) (xy 202.394295 167.179639)
-					(xy 202.32875 167.1775) (xy 201.42875 167.1775) (xy 201.363205 167.179639) (xy 201.236583 167.213567)
-					(xy 201.123056 167.279112) (xy 201.030362 167.371806) (xy 200.964817 167.485333) (xy 200.930889 167.611955)
-					(xy 200.92875 167.6775) (xy 200.92875 168.1275)
+					(xy 300.996249 168.1275) (xy 300.996249 167.6775) (xy 300.99411 167.611955) (xy 300.960182 167.485333)
+					(xy 300.894637 167.371806) (xy 300.801943 167.279112) (xy 300.688416 167.213567) (xy 300.561794 167.179639)
+					(xy 300.496249 167.1775) (xy 299.596249 167.1775) (xy 299.530704 167.179639) (xy 299.404082 167.213567)
+					(xy 299.290555 167.279112) (xy 299.197861 167.371806) (xy 299.132316 167.485333) (xy 299.098388 167.611955)
+					(xy 299.096249 167.6775) (xy 299.096249 168.1275)
 				)
 			)
 		)
@@ -86946,11 +87976,11 @@
 			)
 			(polygon
 				(pts
-					(xy 204.648205 170.075361) (xy 204.521583 170.041432) (xy 204.408056 169.975888) (xy 204.315362 169.883194)
-					(xy 204.249818 169.769667) (xy 204.215889 169.643045) (xy 204.21375 169.5775) (xy 204.21375 169.1275)
-					(xy 206.11375 169.1275) (xy 206.11375 169.5775) (xy 206.111611 169.643045) (xy 206.077682 169.769667)
-					(xy 206.012138 169.883194) (xy 205.919444 169.975888) (xy 205.805917 170.041432) (xy 205.679295 170.075361)
-					(xy 205.61375 170.0775) (xy 204.71375 170.0775)
+					(xy 302.815704 170.075361) (xy 302.689082 170.041432) (xy 302.575555 169.975888) (xy 302.482861 169.883194)
+					(xy 302.417317 169.769667) (xy 302.383388 169.643045) (xy 302.381249 169.5775) (xy 302.381249 169.1275)
+					(xy 304.281249 169.1275) (xy 304.281249 169.5775) (xy 304.27911 169.643045) (xy 304.245181 169.769667)
+					(xy 304.179637 169.883194) (xy 304.086943 169.975888) (xy 303.973416 170.041432) (xy 303.846794 170.075361)
+					(xy 303.781249 170.0775) (xy 302.881249 170.0775)
 				)
 			)
 		)
@@ -86983,11 +88013,11 @@
 			)
 			(polygon
 				(pts
-					(xy 206.11375 169.1275) (xy 206.11375 168.6775) (xy 206.111611 168.611955) (xy 206.077683 168.485333)
-					(xy 206.012138 168.371806) (xy 205.919444 168.279112) (xy 205.805917 168.213567) (xy 205.679295 168.179639)
-					(xy 205.61375 168.1775) (xy 204.71375 168.1775) (xy 204.648205 168.179639) (xy 204.521583 168.213567)
-					(xy 204.408056 168.279112) (xy 204.315362 168.371806) (xy 204.249817 168.485333) (xy 204.215889 168.611955)
-					(xy 204.21375 168.6775) (xy 204.21375 169.1275)
+					(xy 304.281249 169.1275) (xy 304.281249 168.6775) (xy 304.27911 168.611955) (xy 304.245182 168.485333)
+					(xy 304.179637 168.371806) (xy 304.086943 168.279112) (xy 303.973416 168.213567) (xy 303.846794 168.179639)
+					(xy 303.781249 168.1775) (xy 302.881249 168.1775) (xy 302.815704 168.179639) (xy 302.689082 168.213567)
+					(xy 302.575555 168.279112) (xy 302.482861 168.371806) (xy 302.417316 168.485333) (xy 302.383388 168.611955)
+					(xy 302.381249 168.6775) (xy 302.381249 169.1275)
 				)
 			)
 		)
@@ -87020,11 +88050,11 @@
 			)
 			(polygon
 				(pts
-					(xy 211.91375 170.6775) (xy 208.21375 170.6775) (xy 208.148205 170.679639) (xy 208.021583 170.713567)
-					(xy 207.908056 170.779112) (xy 207.815362 170.871806) (xy 207.749817 170.985333) (xy 207.715889 171.111955)
-					(xy 207.71375 171.1775) (xy 207.71375 172.0775) (xy 207.715889 172.143045) (xy 207.749817 172.269667)
-					(xy 207.815362 172.383194) (xy 207.908056 172.475888) (xy 208.021583 172.541433) (xy 208.148205 172.575361)
-					(xy 208.21375 172.5775) (xy 211.91375 172.5775)
+					(xy 310.081249 170.6775) (xy 306.381249 170.6775) (xy 306.315704 170.679639) (xy 306.189082 170.713567)
+					(xy 306.075555 170.779112) (xy 305.982861 170.871806) (xy 305.917316 170.985333) (xy 305.883388 171.111955)
+					(xy 305.881249 171.1775) (xy 305.881249 172.0775) (xy 305.883388 172.143045) (xy 305.917316 172.269667)
+					(xy 305.982861 172.383194) (xy 306.075555 172.475888) (xy 306.189082 172.541433) (xy 306.315704 172.575361)
+					(xy 306.381249 172.5775) (xy 310.081249 172.5775)
 				)
 			)
 		)
@@ -87057,11 +88087,11 @@
 			)
 			(polygon
 				(pts
-					(xy 216.111611 172.143045) (xy 216.077682 172.269667) (xy 216.012138 172.383194) (xy 215.919444 172.475888)
-					(xy 215.805917 172.541432) (xy 215.679295 172.575361) (xy 215.61375 172.5775) (xy 211.91375 172.5775)
-					(xy 211.91375 170.6775) (xy 215.61375 170.6775) (xy 215.679295 170.679639) (xy 215.805917 170.713568)
-					(xy 215.919444 170.779112) (xy 216.012138 170.871806) (xy 216.077682 170.985333) (xy 216.111611 171.111955)
-					(xy 216.11375 171.1775) (xy 216.11375 172.0775)
+					(xy 314.27911 172.143045) (xy 314.245181 172.269667) (xy 314.179637 172.383194) (xy 314.086943 172.475888)
+					(xy 313.973416 172.541432) (xy 313.846794 172.575361) (xy 313.781249 172.5775) (xy 310.081249 172.5775)
+					(xy 310.081249 170.6775) (xy 313.781249 170.6775) (xy 313.846794 170.679639) (xy 313.973416 170.713568)
+					(xy 314.086943 170.779112) (xy 314.179637 170.871806) (xy 314.245181 170.985333) (xy 314.27911 171.111955)
+					(xy 314.281249 171.1775) (xy 314.281249 172.0775)
 				)
 			)
 		)
@@ -87094,11 +88124,11 @@
 			)
 			(polygon
 				(pts
-					(xy 220.648205 169.075361) (xy 220.521583 169.041432) (xy 220.408056 168.975888) (xy 220.315362 168.883194)
-					(xy 220.249818 168.769667) (xy 220.215889 168.643045) (xy 220.21375 168.5775) (xy 220.21375 168.1275)
-					(xy 222.11375 168.1275) (xy 222.11375 168.5775) (xy 222.111611 168.643045) (xy 222.077682 168.769667)
-					(xy 222.012138 168.883194) (xy 221.919444 168.975888) (xy 221.805917 169.041432) (xy 221.679295 169.075361)
-					(xy 221.61375 169.0775) (xy 220.71375 169.0775)
+					(xy 318.815704 169.075361) (xy 318.689082 169.041432) (xy 318.575555 168.975888) (xy 318.482861 168.883194)
+					(xy 318.417317 168.769667) (xy 318.383388 168.643045) (xy 318.381249 168.5775) (xy 318.381249 168.1275)
+					(xy 320.281249 168.1275) (xy 320.281249 168.5775) (xy 320.27911 168.643045) (xy 320.245181 168.769667)
+					(xy 320.179637 168.883194) (xy 320.086943 168.975888) (xy 319.973416 169.041432) (xy 319.846794 169.075361)
+					(xy 319.781249 169.0775) (xy 318.881249 169.0775)
 				)
 			)
 		)
@@ -87131,11 +88161,11 @@
 			)
 			(polygon
 				(pts
-					(xy 222.11375 168.1275) (xy 222.11375 167.6775) (xy 222.111611 167.611955) (xy 222.077683 167.485333)
-					(xy 222.012138 167.371806) (xy 221.919444 167.279112) (xy 221.805917 167.213567) (xy 221.679295 167.179639)
-					(xy 221.61375 167.1775) (xy 220.71375 167.1775) (xy 220.648205 167.179639) (xy 220.521583 167.213567)
-					(xy 220.408056 167.279112) (xy 220.315362 167.371806) (xy 220.249817 167.485333) (xy 220.215889 167.611955)
-					(xy 220.21375 167.6775) (xy 220.21375 168.1275)
+					(xy 320.281249 168.1275) (xy 320.281249 167.6775) (xy 320.27911 167.611955) (xy 320.245182 167.485333)
+					(xy 320.179637 167.371806) (xy 320.086943 167.279112) (xy 319.973416 167.213567) (xy 319.846794 167.179639)
+					(xy 319.781249 167.1775) (xy 318.881249 167.1775) (xy 318.815704 167.179639) (xy 318.689082 167.213567)
+					(xy 318.575555 167.279112) (xy 318.482861 167.371806) (xy 318.417316 167.485333) (xy 318.383388 167.611955)
+					(xy 318.381249 167.6775) (xy 318.381249 168.1275)
 				)
 			)
 		)
@@ -87168,14 +88198,14 @@
 			)
 			(polygon
 				(pts
-					(xy 249.06375 168.5275) (xy 249.066212 168.464536) (xy 249.105126 168.344772) (xy 249.179144 168.242894)
-					(xy 249.281022 168.168876) (xy 249.400786 168.129962) (xy 249.46375 168.1275)
+					(xy 347.231249 168.5275) (xy 347.233711 168.464536) (xy 347.272625 168.344772) (xy 347.346643 168.242894)
+					(xy 347.448521 168.168876) (xy 347.568285 168.129962) (xy 347.631249 168.1275)
 					(arc
-						(start 251.66375 168.1275)
-						(mid 252.370857 168.420393)
-						(end 252.66375 169.1275)
+						(start 349.831249 168.1275)
+						(mid 350.538356 168.420393)
+						(end 350.831249 169.1275)
 					)
-					(xy 249.06375 169.1275)
+					(xy 347.231249 169.1275)
 				)
 			)
 		)
@@ -87208,14 +88238,14 @@
 			)
 			(polygon
 				(pts
-					(xy 249.06375 169.7275) (xy 249.06375 169.1275)
+					(xy 347.231249 169.7275) (xy 347.231249 169.1275)
 					(arc
-						(start 252.66375 169.1275)
-						(mid 252.370857 169.834607)
-						(end 251.66375 170.1275)
+						(start 350.831249 169.1275)
+						(mid 350.538356 169.834607)
+						(end 349.831249 170.1275)
 					)
-					(xy 249.46375 170.1275) (xy 249.400744 170.125307) (xy 249.280898 170.086367) (xy 249.178951 170.012299)
-					(xy 249.104883 169.910352) (xy 249.065943 169.790506)
+					(xy 347.631249 170.1275) (xy 347.568243 170.125307) (xy 347.448397 170.086367) (xy 347.34645 170.012299)
+					(xy 347.272382 169.910352) (xy 347.233442 169.790506)
 				)
 			)
 		)
@@ -87249,14 +88279,14 @@
 			(polygon
 				(pts
 					(arc
-						(start 251.663675 167.587359)
-						(mid 252.370782 167.294466)
-						(end 252.663675 166.587359)
+						(start 349.831174 167.587359)
+						(mid 350.538281 167.294466)
+						(end 350.831174 166.587359)
 					)
 					(arc
-						(start 249.063675 166.587359)
-						(mid 249.356568 167.294466)
-						(end 250.063675 167.587359)
+						(start 347.231174 166.587359)
+						(mid 347.524067 167.294466)
+						(end 348.231174 167.587359)
 					)
 				)
 			)
@@ -87291,14 +88321,14 @@
 			(polygon
 				(pts
 					(arc
-						(start 251.66375 172.6675)
-						(mid 252.370857 172.374607)
-						(end 252.66375 171.6675)
+						(start 349.831249 172.6675)
+						(mid 350.538356 172.374607)
+						(end 350.831249 171.6675)
 					)
 					(arc
-						(start 249.06375 171.6675)
-						(mid 249.356643 172.374607)
-						(end 250.06375 172.6675)
+						(start 347.231249 171.6675)
+						(mid 347.524142 172.374607)
+						(end 348.231249 172.6675)
 					)
 				)
 			)
@@ -87333,14 +88363,14 @@
 			(polygon
 				(pts
 					(arc
-						(start 252.663675 166.587359)
-						(mid 252.370782 165.880252)
-						(end 251.663675 165.587359)
+						(start 350.831174 166.587359)
+						(mid 350.538281 165.880252)
+						(end 349.831174 165.587359)
 					)
 					(arc
-						(start 250.063675 165.587359)
-						(mid 249.356568 165.880252)
-						(end 249.063675 166.587359)
+						(start 348.231174 165.587359)
+						(mid 347.524067 165.880252)
+						(end 347.231174 166.587359)
 					)
 				)
 			)
@@ -87375,14 +88405,14 @@
 			(polygon
 				(pts
 					(arc
-						(start 252.66375 171.6675)
-						(mid 252.370857 170.960393)
-						(end 251.66375 170.6675)
+						(start 350.831249 171.6675)
+						(mid 350.538356 170.960393)
+						(end 349.831249 170.6675)
 					)
 					(arc
-						(start 250.06375 170.6675)
-						(mid 249.356643 170.960393)
-						(end 249.06375 171.6675)
+						(start 348.231249 170.6675)
+						(mid 347.524142 170.960393)
+						(end 347.231249 171.6675)
 					)
 				)
 			)
@@ -87416,15 +88446,15 @@
 			)
 			(polygon
 				(pts
-					(xy 231.86375 162.471222) (xy 231.671035 162.490118) (xy 231.48566 162.546086) (xy 231.314687 162.636994)
-					(xy 231.164627 162.75938) (xy 231.041197 162.908581) (xy 230.949098 163.078916) (xy 230.891837 163.263895)
-					(xy 230.871596 163.456473) (xy 230.889146 163.649316) (xy 230.943819 163.835076) (xy 231.033531 164.00668)
-					(xy 231.154866 164.157591) (xy 231.303202 164.282059) (xy 231.47289 164.375346) (xy 231.657465 164.433897)
-					(xy 231.849897 164.455481) (xy 232.042857 164.439278) (xy 232.228995 164.385904) (xy 232.401221 164.297392)
-					(xy 232.552975 164.177113) (xy 232.678476 164.029649) (xy 232.772945 163.860618) (xy 232.832783 163.676456)
-					(xy 232.85571 163.484179) (xy 232.840855 163.29111) (xy 232.788781 163.104604) (xy 232.701474 162.931764)
-					(xy 232.582257 162.779175) (xy 232.435673 162.652647) (xy 232.267305 162.557) (xy 232.083566 162.495878)
-					(xy 231.891453 162.471609)
+					(xy 330.031249 162.471222) (xy 329.838534 162.490118) (xy 329.653159 162.546086) (xy 329.482186 162.636994)
+					(xy 329.332126 162.75938) (xy 329.208696 162.908581) (xy 329.116597 163.078916) (xy 329.059336 163.263895)
+					(xy 329.039095 163.456473) (xy 329.056645 163.649316) (xy 329.111318 163.835076) (xy 329.20103 164.00668)
+					(xy 329.322365 164.157591) (xy 329.470701 164.282059) (xy 329.640389 164.375346) (xy 329.824964 164.433897)
+					(xy 330.017396 164.455481) (xy 330.210356 164.439278) (xy 330.396494 164.385904) (xy 330.56872 164.297392)
+					(xy 330.720474 164.177113) (xy 330.845975 164.029649) (xy 330.940444 163.860618) (xy 331.000282 163.676456)
+					(xy 331.023209 163.484179) (xy 331.008354 163.29111) (xy 330.95628 163.104604) (xy 330.868973 162.931764)
+					(xy 330.749756 162.779175) (xy 330.603172 162.652647) (xy 330.434804 162.557) (xy 330.251065 162.495878)
+					(xy 330.058952 162.471609)
 				)
 			)
 		)
@@ -87457,15 +88487,15 @@
 			)
 			(polygon
 				(pts
-					(xy 231.86375 165.011222) (xy 231.671035 165.030118) (xy 231.48566 165.086086) (xy 231.314687 165.176994)
-					(xy 231.164627 165.29938) (xy 231.041197 165.448581) (xy 230.949098 165.618916) (xy 230.891837 165.803895)
-					(xy 230.871596 165.996473) (xy 230.889146 166.189316) (xy 230.943819 166.375076) (xy 231.033531 166.54668)
-					(xy 231.154866 166.697591) (xy 231.303202 166.822059) (xy 231.47289 166.915346) (xy 231.657465 166.973897)
-					(xy 231.849897 166.995481) (xy 232.042857 166.979278) (xy 232.228995 166.925904) (xy 232.401221 166.837392)
-					(xy 232.552975 166.717113) (xy 232.678476 166.569649) (xy 232.772945 166.400618) (xy 232.832783 166.216456)
-					(xy 232.85571 166.024179) (xy 232.840855 165.83111) (xy 232.788781 165.644604) (xy 232.701474 165.471764)
-					(xy 232.582257 165.319175) (xy 232.435673 165.192647) (xy 232.267305 165.097) (xy 232.083566 165.035878)
-					(xy 231.891453 165.011609)
+					(xy 330.031249 165.011222) (xy 329.838534 165.030118) (xy 329.653159 165.086086) (xy 329.482186 165.176994)
+					(xy 329.332126 165.29938) (xy 329.208696 165.448581) (xy 329.116597 165.618916) (xy 329.059336 165.803895)
+					(xy 329.039095 165.996473) (xy 329.056645 166.189316) (xy 329.111318 166.375076) (xy 329.20103 166.54668)
+					(xy 329.322365 166.697591) (xy 329.470701 166.822059) (xy 329.640389 166.915346) (xy 329.824964 166.973897)
+					(xy 330.017396 166.995481) (xy 330.210356 166.979278) (xy 330.396494 166.925904) (xy 330.56872 166.837392)
+					(xy 330.720474 166.717113) (xy 330.845975 166.569649) (xy 330.940444 166.400618) (xy 331.000282 166.216456)
+					(xy 331.023209 166.024179) (xy 331.008354 165.83111) (xy 330.95628 165.644604) (xy 330.868973 165.471764)
+					(xy 330.749756 165.319175) (xy 330.603172 165.192647) (xy 330.434804 165.097) (xy 330.251065 165.035878)
+					(xy 330.058952 165.011609)
 				)
 			)
 		)
@@ -87498,7 +88528,7 @@
 			)
 			(polygon
 				(pts
-					(xy 178.51375 175.3275) (xy 178.51375 162.9275) (xy 198.91375 162.9275) (xy 198.91375 175.3275)
+					(xy 276.681249 175.3275) (xy 276.681249 162.9275) (xy 297.081249 162.9275) (xy 297.081249 175.3275)
 				)
 			)
 		)
@@ -87531,8 +88561,8 @@
 			)
 			(polygon
 				(pts
-					(xy 198.46375 174.8775) (xy 198.46375 173.0675) (xy 198.86375 173.0675) (xy 198.86375 165.1875)
-					(xy 198.46375 165.1875) (xy 198.46375 163.3775) (xy 178.96375 163.3775) (xy 178.96375 174.8775)
+					(xy 296.631249 174.8775) (xy 296.631249 173.0675) (xy 297.031249 173.0675) (xy 297.031249 165.1875)
+					(xy 296.631249 165.1875) (xy 296.631249 163.3775) (xy 277.131249 163.3775) (xy 277.131249 174.8775)
 				)
 			)
 		)
@@ -87817,6 +88847,212 @@
 		)
 		(model "${KICAD9_3DMODEL_DIR}/Module.3dshapes/RaspberryPi_Pico_WH_Socketed.step"
 			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Stabilizer_MX_2.00u"
+		(layer "F.Cu")
+		(uuid "ebe4a4dc-5c7a-4513-baee-368a0f0a0694")
+		(at 420.160946 231.675)
+		(descr "MX PCB Stabilizer 2.00u 2.25u 2.50u 2.75u")
+		(tags "MX Keyboard Stabilizer 2.00u 2.25u 2.50u 2.75u Cutout")
+		(property "Reference" "STAB2"
+			(at 0 -2 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2787c081-8a4d-42b5-89a3-b5ccd74c4248")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Stabilizer_MX_2.00u"
+			(at 0 2 0)
+			(layer "F.Fab")
+			(uuid "6484f890-059c-40c6-b9b2-559857992b91")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "36753821-af16-4be9-87c9-86ee043e2da2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fc232259-d73f-4fed-8a2d-d2539b5b5ca9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(fp_line
+			(start -2 0)
+			(end 2 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "903ef7c6-5e14-4867-8bb5-29023a657bdd")
+		)
+		(fp_line
+			(start 0 2)
+			(end 0 -2)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "319320ef-639b-4393-a9f1-bd750bdbe575")
+		)
+		(fp_line
+			(start -15.313 -5.53)
+			(end -15.313 6.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "0fe33498-f371-43fe-b566-1296049c1f1f")
+		)
+		(fp_line
+			(start -15.313 6.77)
+			(end -8.563 6.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "97168b86-4d9e-412d-aa63-8fdbede52675")
+		)
+		(fp_line
+			(start -8.563 -5.53)
+			(end -15.313 -5.53)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "39af4159-83b0-4fac-857b-4f367425608f")
+		)
+		(fp_line
+			(start -8.563 6.77)
+			(end -8.563 -5.53)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "f9d5fad8-1264-4a91-8269-07adfb43914a")
+		)
+		(fp_line
+			(start 8.563 -5.53)
+			(end 8.563 6.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "eab07ef3-3e5c-4577-844c-50562ea434c5")
+		)
+		(fp_line
+			(start 8.563 6.77)
+			(end 15.313 6.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "e233eb15-26ee-495b-9156-d7bb54af48e1")
+		)
+		(fp_line
+			(start 15.313 -5.53)
+			(end 8.563 -5.53)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "5cc813a8-aabb-44d2-941e-0529b12bfa04")
+		)
+		(fp_line
+			(start 15.313 6.77)
+			(end 15.313 -5.53)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco1.User")
+			(uuid "eddb6091-6295-4dab-b0ed-99e5a0bd49ef")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "8e7457ed-ddde-49e7-b661-079cb0f35923")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at -11.938 -6.985)
+			(size 3.048 3.048)
+			(drill 3.048)
+			(layers "*.Cu" "*.Mask")
+			(uuid "cc1d3983-1879-4b8c-9c0b-7cdfda56a7ff")
+		)
+		(pad "" np_thru_hole circle
+			(at -11.938 8.225)
+			(size 3.9878 3.9878)
+			(drill 3.9878)
+			(layers "*.Cu" "*.Mask")
+			(uuid "5f85d079-297b-4706-86e2-969414ca33de")
+		)
+		(pad "" np_thru_hole circle
+			(at 11.938 -6.985)
+			(size 3.048 3.048)
+			(drill 3.048)
+			(layers "*.Cu" "*.Mask")
+			(uuid "677a0fcb-0942-45ee-adb3-ecd68fc79218")
+		)
+		(pad "" np_thru_hole circle
+			(at 11.938 8.225)
+			(size 3.9878 3.9878)
+			(drill 3.9878)
+			(layers "*.Cu" "*.Mask")
+			(uuid "77d47df9-0e10-437b-82cc-a0e9e38ab982")
+		)
+		(embedded_fonts no)
+		(model "${SCOTTOKEEBS_KICAD}/3dmodels/ScottoKeebs_Stabilizer.3dshapes/Stabilizer_MX_2.00u.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -91740,7 +92976,7 @@
 			(size 3.55 2.5)
 			(layers "B.Cu")
 			(roundrect_rratio 0.1)
-			(net 24 "COL8")
+			(net 7 "COL10")
 			(pinfunction "1")
 			(pintype "passive")
 			(uuid "88d2b089-c89d-4ce3-9cbe-7e3b03b48536")
@@ -91751,7 +92987,7 @@
 			(drill 3.05)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 24 "COL8")
+			(net 7 "COL10")
 			(pinfunction "1")
 			(pintype "passive")
 			(uuid "0e561867-ea43-4cd7-9ad1-a41a6a155cdc")
@@ -93010,7 +94246,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "f8130077-16cd-4dd0-bfc2-30cd76a04f80")
-		(at 296.49 165.2375)
+		(at 381.45625 165.2375)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R2"
@@ -94821,7 +96057,7 @@
 	(footprint "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "fda84bfa-c23a-4e55-a454-85a0d51264b5")
-		(at 313.15875 174.525)
+		(at 398.125 174.525)
 		(descr "Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=10.16mm, length*diameter=5.2*2.7mm^2, https://www.diodes.com/assets/Package-Files/DO-41-Plastic.pdf")
 		(tags "Diode DO-41_SOD81 series Axial Horizontal pin pitch 10.16mm  length 5.2mm diameter 2.7mm")
 		(property "Reference" "D1"
